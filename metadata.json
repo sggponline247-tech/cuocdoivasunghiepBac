@@ -1,0 +1,6 @@
+{
+  "name": "Cuộc đời và Sự nghiệp Cách mạng của Chủ tịch Hồ Chí Minh (1890 - 1969)",
+  "description": "Ấn phẩm E-Magazine theo dòng thời gian, tái hiện cuộc đời, sự nghiệp cách mạng và chiều không gian văn hóa Hồ Chí Minh từ năm 1890 đến 1969 cùng di sản trường tồn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
