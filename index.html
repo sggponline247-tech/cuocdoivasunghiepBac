@@ -530,7 +530,7 @@
           era: 'era-1',
           dateLabel: 'Ngày 19-5-1890',
           shortYear: '1890',
-          summary: 'Người sinh ra tại làng Kim Liên, xã Nam Liên, huyện Nam Đàn, tỉnh Nghệ An (nay là xã Kim Liên, tỉnh Nghệ An), được đặt tên là Nguyễn Sinh Cung.',
+          summary: 'Người sinh ra tại làng Kim Liên, xã Nam Liên, huyện Nam Đàn, <br class="hidden lg:inline" />tỉnh&nbsp;Nghệ&nbsp;An (nay là xã Kim Liên, tỉnh&nbsp;Nghệ&nbsp;An), được đặt tên là <br class="hidden lg:inline" />Nguyễn&nbsp;Sinh&nbsp;Cung.',
           featured: true,
           plates: [
             {
@@ -551,7 +551,7 @@
             {
               id: 'plate-quoc-hoc',
               src: '/assets/aistudio/2_-_Tr__ng_Qu_c_h_c_Hu__l__ng_i_tr__ng_m__ng__i_thanh_ni_n_y_u_n__c_Nguy_n_T_t_Th_nh_-_Ch__t_ch_H__Ch__Minh_t_ng_theo_h_c_v_o_nh_ng_n_m___u_th__k__XX_318e9256.webp',
-              caption: 'Trường Quốc học Huế là ngôi trường mà người thanh niên yêu nước Nguyễn Tất Thành - Chủ tịch Hồ Chí Minh từng theo học vào những năm đầu thế kỷ XX',
+              caption: 'Trường Quốc học Huế là ngôi trường mà người thanh niên yêu nước Nguyễn Tất Thành - <br class="hidden lg:inline" />Chủ&nbsp;tịch Hồ Chí Minh từng theo học vào những năm đầu thế kỷ XX',
             },
           ],
         },
@@ -701,7 +701,7 @@
           era: 'era-2',
           dateLabel: 'Năm 1942-1943',
           shortYear: '1942-1943',
-          summary: 'Người bị chính quyền Tưởng Giới Thạch bắt giam tại các nhà lao ở tỉnh Quảng Tây (Trung Quốc). Trong thời gian này, Bác viết tập thơ “Ngục trung nhật ký” (Nhật ký trong tù), gồm 134 bài theo thể Đường luật.',
+          summary: 'Người bị chính quyền Tưởng Giới Thạch bắt giam tại các nhà lao ở tỉnh Quảng Tây (Trung Quốc). Trong thời gian này, Bác viết tập thơ “Ngục trung nhật ký” (Nhật ký trong tù), gồm 134 bài theo thể <br class="hidden lg:inline" />Đường&nbsp;luật.',
           featured: false,
           plates: [
             {
@@ -761,7 +761,7 @@
           era: 'era-3',
           dateLabel: 'Năm 1951',
           shortYear: '1951',
-          summary: 'Tại Đại hội lần thứ II của Đảng, Người được bầu làm Chủ tịch Ban Chấp hành Trung ương Đảng.',
+          summary: 'Tại Đại hội lần thứ II của Đảng, Người được bầu làm Chủ tịch <br class="hidden lg:inline" />Ban&nbsp;Chấp&nbsp;hành Trung ương Đảng.',
           featured: false,
           plates: [
             {
@@ -801,7 +801,7 @@
           era: 'era-3',
           dateLabel: 'Năm 1960',
           shortYear: '1960',
-          summary: 'Tại Đại hội lần thứ III của Đảng, Người được bầu làm Chủ tịch Ban Chấp hành Trung ương Đảng Lao động Việt Nam.',
+          summary: 'Tại Đại hội lần thứ III của Đảng, Người được bầu làm Chủ tịch <br class="hidden lg:inline" />Ban&nbsp;Chấp&nbsp;hành Trung ương Đảng Lao động Việt&nbsp;Nam.',
           featured: false,
           plates: [
             {
@@ -906,7 +906,7 @@
 
       // Render a static vintage white-bordered photographic print figure HTML string
       function renderPlateFigure(plate) {
-        const altText = (plate.caption || 'Tư liệu lịch sử').replace(/"/g, '&quot;');
+        const altText = (plate.caption || 'Tư liệu lịch sử').replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/"/g, '&quot;');
         const captionHtml = plate.caption
           ? `<figcaption class="mt-3 text-xs font-letterpress italic leading-relaxed text-[#4A3D2F]">${plate.caption}</figcaption>`
           : '';
