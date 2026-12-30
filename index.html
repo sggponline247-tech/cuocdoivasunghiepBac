@@ -217,11 +217,16 @@
       content: '';
       position: absolute;
       top: 0;
-      bottom: 0;
+      bottom: 2px;
       left: 1rem;
       width: 4px;
       background-color: var(--accent-crimson);
       transform: translateX(-50%);
+    }
+
+    .crimson-timeline > section:last-child,
+    .crimson-timeline > section:last-child > .timeline-milestone:last-child {
+      padding-bottom: 0;
     }
 
     @media (min-width: 1024px) {
@@ -492,6 +497,10 @@
             </div>
           </div>
         </div>
+
+        <p class="mt-10 pt-5 border-t border-[#FFF5E0]/25 text-right font-letterpress italic text-sm text-[#FFF5E0]/90">
+          Ảnh: Tư liệu
+        </p>
       </div>
     </section>
   </main>
@@ -1003,7 +1012,7 @@
         }).join('');
 
         magazineView.innerHTML = `
-          <div class="crimson-timeline py-4">
+          <div class="crimson-timeline pt-4 pb-0">
             ${chaptersHtml}
           </div>
         `;
